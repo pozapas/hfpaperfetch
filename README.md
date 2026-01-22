@@ -2,21 +2,21 @@
 
 > Automated daily downloader for Hugging Face trending papers. Fetches PDFs, organizes by date, and tracks duplicates.
 
-[![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/downloads/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/pozapas/hfpaperfetch)
+[![Python Version](https://img.shields.io/badge/python-3.7%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-windows%20%7C%20linux%20%7C%20macos-lightgrey?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/pozapas/hfpaperfetch)
 
 **HFPaperFetch** is a Python-based automation tool that simplifies keeping up with the latest research papers from Hugging Face. It automatically downloads trending papers daily, organizes them by date, and ensures you never miss important research.
 
-## ✨ Features
+## Features
 
-- **Automated Downloads**: Automatically fetches papers from Hugging Face Daily Papers
-- **Smart Organization**: Organizes papers by date in structured directories
-- **Duplicate Prevention**: Tracks downloaded papers to avoid redundant downloads
-- **Download Summaries**: Generates JSON summaries for each download session
-- **Comprehensive Logging**: Detailed logs for debugging and monitoring
-- **Multi-Format Support**: Handles direct PDFs, arXiv links, and various paper sources
-- **Flexible Scheduling**: Multiple options for automated daily runs
+- Automatically fetches papers from Hugging Face Daily Papers
+- Organizes papers by date in structured directories
+- Tracks downloaded papers to avoid redundant downloads
+- Generates JSON summaries for each download session
+- Detailed logs for debugging and monitoring
+- Handles direct PDFs, arXiv links, and various paper sources
+- Multiple options for automated daily runs
 
 ## Quick Start
 
@@ -99,7 +99,7 @@ hfpaperfetch/
     └── downloaded_papers.json
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 Customize the downloader by modifying `download_papers.py`:
 
