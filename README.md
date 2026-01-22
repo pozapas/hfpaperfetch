@@ -1,4 +1,4 @@
-# PaperFetch
+# HFPaperFetch
 
 > Automated daily downloader for Hugging Face trending papers. Fetches PDFs, organizes by date, and tracks duplicates.
 
@@ -6,19 +6,19 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/pozapas/hfpaperfetch)
 
-**PaperFetch** is a Python-based automation tool that simplifies keeping up with the latest research papers from Hugging Face. It automatically downloads trending papers daily, organizes them by date, and ensures you never miss important research.
+**HFPaperFetch** is a Python-based automation tool that simplifies keeping up with the latest research papers from Hugging Face. It automatically downloads trending papers daily, organizes them by date, and ensures you never miss important research.
 
 ## ✨ Features
 
-- **🔄 Automated Downloads**: Automatically fetches papers from Hugging Face Daily Papers
-- **📁 Smart Organization**: Organizes papers by date in structured directories
-- **🚫 Duplicate Prevention**: Tracks downloaded papers to avoid redundant downloads
-- **📊 Download Summaries**: Generates JSON summaries for each download session
-- **📝 Comprehensive Logging**: Detailed logs for debugging and monitoring
-- **🔗 Multi-Format Support**: Handles direct PDFs, arXiv links, and various paper sources
-- **⏰ Flexible Scheduling**: Multiple options for automated daily runs
+- **Automated Downloads**: Automatically fetches papers from Hugging Face Daily Papers
+- **Smart Organization**: Organizes papers by date in structured directories
+- **Duplicate Prevention**: Tracks downloaded papers to avoid redundant downloads
+- **Download Summaries**: Generates JSON summaries for each download session
+- **Comprehensive Logging**: Detailed logs for debugging and monitoring
+- **Multi-Format Support**: Handles direct PDFs, arXiv links, and various paper sources
+- **Flexible Scheduling**: Multiple options for automated daily runs
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -52,7 +52,7 @@ This will:
 - Store them in `papers/YYYY-MM-DD/` directory
 - Create a summary JSON file with download statistics
 
-## 📋 Automated Scheduling
+## Automated Scheduling
 
 ### Option 1: Windows Task Scheduler
 
@@ -115,7 +115,7 @@ downloader = HFPapersDownloader(
 - `base_url`: URL of the Hugging Face papers page (default: `"https://huggingface.co/papers"`)
 - `storage_dir`: Directory where papers are stored (default: `"papers"`)
 
-## 📊 Logging
+## Logging
 
 All activities are logged for monitoring and debugging:
 
@@ -130,7 +130,7 @@ Example log output:
 2026-01-22 09:00:05 - INFO - Successfully downloaded: Agentic Reasoning for Large Language Models.pdf (2456789 bytes)
 ```
 
-## 🔧 Advanced Usage
+## Advanced Usage
 
 ### Custom Scheduling
 
@@ -158,44 +158,7 @@ pip install selenium
 
 3. Modify `_get_paper_links()` method to use Selenium WebDriver
 
-## 🐛 Troubleshooting
-
-### No Papers Found
-
-**Issue**: Script reports "No paper links found"
-
-**Solution**: 
-- Check your internet connection
-- Verify the Hugging Face papers page is accessible
-- The page structure may have changed; check the HTML structure
-
-### PDF Download Fails
-
-**Issue**: Some papers fail to download
-
-**Solution**:
-- Check the logs for specific error messages
-- Some papers may require authentication
-- Verify the paper has a direct PDF link available
-
-### Permission Errors
-
-**Issue**: Cannot write to storage directory
-
-**Solution**:
-- Ensure you have write permissions in the storage directory
-- Check if the directory path is correct
-- Run with appropriate user permissions
-
-### Duplicate Downloads
-
-**Issue**: Papers are being downloaded multiple times
-
-**Solution**:
-- Check that `downloaded_papers.json` is being created and updated
-- Verify file permissions allow writing to the tracking file
-
-## 📝 Notes
+## Notes
 
 - **Rate Limiting**: The script includes a 1-second delay between downloads to be respectful to servers
 - **Duplicate Tracking**: Papers are tracked by their unique paper ID (arXiv ID format)
@@ -212,19 +175,10 @@ Contributions are welcome! If you'd like to contribute:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
-
-- [Hugging Face](https://huggingface.co/) for providing the papers platform
-- The research community for sharing their work
-
-## 📧 Support
+## Support
 
 For issues, questions, or suggestions, please open an issue on [GitHub](https://github.com/pozapas/hfpaperfetch/issues).
-
----
-
-**Made with ❤️ for the research community**
